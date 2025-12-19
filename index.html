@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tripadvisor</title>
+
+    <!--Google Style Sheet For Font-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Gabarito&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Young+Serif&display=swap"
+        rel="stylesheet">
+
+    <!--My Style Sheet-->
+    <link rel="stylesheet" href="style.css">
+
+    <!--Font-Awesome CDN-->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+    <div class="fixed">
+        &#10022;
+        <p>Ask Ollie</p>
+    </div>
+
+    <!--Header-->
+    <div class="header">
+        <div class="menu">
+            <i class="fa-solid fa-bars" style="color: #000205;"></i>
+        </div>
+
+        <div class="header__title">
+            <img src="images/tripadvisor.png" alt="tripadvisor-image">
+            <h2>Tripadvisor</h2>
+        </div>
+
+        <div class="user">
+            <i class="fa-regular fa-circle-user" style="color: #000000;"></i>
+        </div>
+
+        <div class="header__informations">
+            <p>Discover</p>
+            <p>Trips</p>
+            <p>Review</p>
+            <p>More</p>
+        </div>
+
+        <div class="header__sign-in">
+            <div>
+                <i class="fa-sharp fa-solid fa-globe"></i>
+                <p>INR</p>
+            </div>
+            <button>Sign in</button>
+        </div>
+    </div>
+
+    <!--Categories-->
+    <div class="categories">
+        <div class="categories__title">
+            <p class="categories__title-1">Where to ？</p>
+            <p class="categories__title-2">Stay somewhere great</p>
+            <p class="categories__title-3">Do something fun</p>
+            <p class="categories__title-4">Find places to eat</p>
+        </div>
+
+        <div class="categories__items">
+            <div class="categories__items-1">
+                <i class="fa-regular fa-house" style="color: #000000;"></i>
+                <p>Search All</p>
+            </div>
+            <div class="categories__items-2">
+                <i class="fa-solid fa-bed" style="color: #000000;"></i>
+                <p>Hotels</p>
+            </div>
+            <div class="categories__items-3">
+                <i class="fa-regular fa-camera" style="color: #000000;"></i>
+                <p>Things to Do</p>
+            </div>
+            <div class="categories__items-4">
+                <i class="fa-solid fa-utensils" style="color: #000000;"></i>
+                <p>Restarent</p>
+            </div>
+        </div>
+    </div>
+
+    <!--Searchbor-->
+    <div class="search-box">
+        <div class="search-box__card">
+            <div class="search-box__card__search-area">
+                <i class="fa-solid fa-magnifying-glass" style="color: #000000;"></i>
+                <input type="text" placeholder="Places to go, things to do, hotels...">
+            </div>
+            <button>Search</button>
+        </div>
+    </div>
+
+    <!--Booking Card-->
+    <div class="booking-container">
+        <div class="booking-card">
+            <div class="booking-card__image">
+                <img src="images/booking-images.jpg" alt="">
+            </div>
+
+            <div class="booking-card__title">
+                <h1>Find things to do for everything you’re into</h1>
+                <p>Browse 400,000+ experiences and book with us.</p>
+                <button>Book now</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!--intrested-->
+    <div class="interested-container">
+        <h3 class="interested-container__title">Find things to do by interest</h3>
+        <p class="interested-container__sub-title">Whatever you're into, we’ve got it</p>
+        <div class="image-container">
+            <div class="image-container__card">
+                <img src="images/natural.jpg" alt="">
+                <p>Outdoors
+                <p>
+            </div>
+
+            <div class="image-container__card">
+                <img src="images/food.jpg" alt="">
+                <p>Food</p>
+            </div>
+
+            <div class="image-container__card">
+                <img src="images/culture.jpg" alt="">
+                <p>Culture</p>
+            </div>
+
+            <div class="image-container__card">
+                <img src="images/water.jpg" alt="">
+                <p>Water</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!--Explor Chennai-->
+    <div class="explor-container">
+        <h3 class="explor-container__title">Explore experiences near Chennai (Madras)</h3>
+        <p class="explor-container__sub-title">Can’t-miss picks near you</p>
+        <div class="image-container-2">
+            <div class="image-container-2__card">
+                <img src="images/c1.jpg" alt="">
+                <p>Pondicherry & Mahabalipuram one day trip from Chennai with Lunch</p>
+                <p class="image-container-2__rating">4.9 ⭐⭐⭐⭐ (9)</p>
+                <p class="image-container-2__rate">from ₹17,421 per adult</p>
+            </div>
+
+            <div class="image-container-2__card">
+                <img src="images/c2.jpg" alt="">
+                <p>Chennai Market Tour & Cooking Class in a Local Home with Meena</p>
+                <p class="image-container-2__rating">5.0 ⭐⭐⭐⭐⭐ (25)</p>
+                <p class="image-container-2__rate">from ₹4,976 per adult</p>
+            </div>
+
+            <div class="image-container-2__card">
+                <img src="images/c3.jpg" alt="">
+                <p>Total Chennai city tour in Private car with guide & lunch by Wonder tours</p>
+                <p class="image-container-2__rating">5.0 ⭐⭐⭐⭐⭐ (64)</p>
+                <p class="image-container-2__rate">from ₹5,068 per adult</p>
+            </div>
+
+            <div class="image-container-2__card">
+                <img src="images/c4.jpg" alt="">
+                <p>British Architecture Walk, an immersive walking tour in Chennai</p>
+                <p class="image-container-2__rating">4.7 ⭐⭐⭐⭐ (55)</p>
+                <p class="image-container-2__rate">from ₹5,068 per adult</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!--Advertisment Card-->
+    <div class="Advertisment-container">
+        <div class="Advertisment-card">
+            <div class="Advertisment-card__header">
+                <img src="images/tripadvisor.png" alt="tripadvisor-image">
+                <p>Tripadvisor Foundation</p>
+            </div>
+
+            <div class="Advertisment-card__image">
+                <img src="images/a1.jpg" alt="">
+            </div>
+
+            <div class="Advertisment-card__title">
+                <div class="Advertisment-card__title__header">
+                    <img src="images/tripadvisor.png" alt="tripadvisor-image">
+                    <p>Tripadvisor Foundation</p>
+                </div>
+                <h2>Show some love to small businesses</h2>
+                <p>Donate to Kiva.org today to provide loans to local entrepreneurs and the Tripadvisor Foundation will
+                    match it, up to $150,000 USD collectively. Terms apply.</p>
+                <button>Donate now</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!--My Trip-->
+    <div class="my-trip-container">
+        <div class="my-trip-container__card">
+            <img src="images/my-trip.jpg" alt="">
+            <div class="my-trip-container__card__title">
+                <h3>Plan your trip your way</h3>
+                <p>Save your faves and more with Trips.</p>
+            </div>
+            <button>Get started</button>
+        </div>
+    </div>
+
+    <!--Explor World-->
+    <div class="explor-container">
+        <h3 class="explor-container__title">Big cities, big holiday cheer</h3>
+        <p class="explor-container__sub-title">Eat, drink, shop, and be merry</p>
+        <div class="image-container-2">
+            <div class="image-container-2__card">
+                <img src="images/w1.jpg" alt="">
+                <p class="image-container-2__city-name">Amsterdam</p>
+                <p>Amsterdam Light Festival Canal Cruise With Unlimited Drinks</p>
+                <p class="image-container-2__rating">4.5 ⭐⭐⭐⭐ (444)</p>
+                <p class="image-container-2__rate">from ₹2,729 per adult</p>
+            </div>
+
+            <div class="image-container-2__card">
+                <img src="images/w2.jpg" alt="">
+                <p class="image-container-2__city-name">New York City</p>
+                <p>Dyker Heights Brooklyn Christmas Lights Tour</p>
+                <p class="image-container-2__rating">5.0 ⭐⭐⭐⭐⭐ (228)</p>
+                <p class="image-container-2__rate">from ₹5,529 per adult</p>
+            </div>
+
+            <div class="image-container-2__card">
+                <img src="images/w3.jpg" alt="">
+                <p class="image-container-2__city-name">Chicago</p>
+                <p>Chicago-Style Holiday Hike: Festive Food and Walking Tour</p>
+                <p class="image-container-2__rating">4.9 ⭐⭐⭐⭐ (27)</p>
+                <p class="image-container-2__rate">from ₹7,831 per adult</p>
+            </div>
+
+            <div class="image-container-2__card">
+                <img src="images/w4.jpg" alt="">
+                <p class="image-container-2__city-name">Dublin</p>
+                <p>Merry Ploughboys Irish Night Dublin Admission Ticket</p>
+                <p class="image-container-2__rating">4.7 ⭐⭐⭐⭐ (38)</p>
+                <p class="image-container-2__rate">from ₹3,648 per adult</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!--suggestions-->
+    <div class="interested-container">
+        <h2 class="interested-container__title">Your next trip is waiting</h2>
+        <p class="suggestions-container__sub-title">Weekend getaways from Coimbatore</p>
+        <div class="image-container">
+            <div class="image-container__card">
+                <img src="images/s1.jpg" alt="">
+                <p>Ooty (Udhagamandalam), India
+                <p>
+            </div>
+
+            <div class="image-container__card">
+                <img src="images/s2.jpg" alt="">
+                <p>Madurai, India</p>
+            </div>
+
+            <div class="image-container__card">
+                <img src="images/s3.jpg" alt="">
+                <p>Bengaluru, India</p>
+            </div>
+
+            <div class="image-container__card">
+                <img src="images/s4.jpg" alt="">
+                <p>Varkala Town, India</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!--Iconic places-->
+    <div class="interested-container">
+        <h3 class="interested-container__title">Iconic places you need to see</h3>
+        <div class="image-container">
+            <div class="image-container__card">
+                <img src="images/i1.jpg" alt="">
+                <p>Rome, Italy
+                <p>
+            </div>
+
+            <div class="image-container__card">
+                <img src="images/i2.jpg" alt="">
+                <p>Paris, France</p>
+            </div>
+
+            <div class="image-container__card">
+                <img src="images/i3.jpg" alt="">
+                <p>Las Vegas, NV</p>
+            </div>
+
+            <div class="image-container__card">
+                <img src="images/i4.jpg" alt="">
+                <p>Reykjavik, Iceland</p>
+            </div>
+        </div>
+    </div>
+
+    <!--Advertisment Card-2-->
+    <div class="Advertisment-container">
+        <div class="Advertisment-card">
+            <div class="Advertisment-card__header">
+                <img src="images/tripadvisor.png" alt="tripadvisor-image">
+                <p>Sponsored by Wanderlab</p>
+            </div>
+
+            <div class="Advertisment-card__image">
+                <img src="images/a2.jpg" alt="">
+            </div>
+
+            <div class="Advertisment-card__title">
+                <div class="Advertisment-card__title__header">
+                    <img src="images/tripadvisor.png" alt="tripadvisor-image">
+                    <p>Sponsored by Wanderlab</p>
+                </div>
+                <h2>Watch The Wanderer</h2>
+                <p>Tripadvisor’s award-winning travel series, now streaming on Amazon Prime Video</p>
+                <button>Learn more</button>
+            </div>
+        </div>
+    </div>
+
+    <!--Advertisment Card-3-->
+    <div class="Advertisment-card-3">
+        <div class="Advertisment-card__title-3">
+            <div class="Advertisment-card__header-3">
+                <img src="images/a3-logo.jpg" alt="tripadvisor-image">
+            </div>
+            <h1>Travellers' Choice Awards Best of the Best</h1>
+            <p>Among our top 1% of places, stays, eats, and experiences—decided by you.</p>
+            <button>See the winners</button>
+        </div>
+
+        <div class="Advertisment-card__image-3">
+            <img src="images/a3.jpg" alt="">
+        </div>
+    </div>
+
+    <!--Collections-->
+    <div class="collections-container">
+        <h3 class="collections-container__title">Browse themed collections</h3>
+        <div class="collections-image-container">
+            <div class="collections-image-container__card">
+                <img src="images/collection1.jpg" alt="">
+                <p class="collections-image-container__card__inside">Winter in Maui</p>
+                <p class="collections-image-container__card__title">See what makes this place so magical at this time of
+                    year</p>
+            </div>
+
+            <div class="collections-image-container__card">
+                <img src="images/collection2.jpg" alt="">
+                <p class="collections-image-container__card__inside">Mix it up after dark</p>
+                <p class="collections-image-container__card__title">From cosy cocktail bars to chic nightclubs</p>
+            </div>
+
+            <div class="collections-image-container__card">
+                <img src="images/collection3.jpg" alt="">
+                <p class="collections-image-container__card__inside">Art and culture for days</p>
+                <p class="collections-image-container__card__title">The city’s best museums, galleries and more</p>
+            </div>
+
+            <div class="collections-image-container__card">
+                <img src="images/collection4.jpg" alt="">
+                <p class="collections-image-container__card__inside">If you're feeling fancy-ish</p>
+                <p class="collections-image-container__card__title">Luxury experiences that are totally worth it</p>
+            </div>
+        </div>
+    </div>
+
+    <!--Footer-->
+    <div class="footer-container">
+        <div class="footer-container__card">
+            <div class="footer-container__card-1">
+                <div class="footer-container__card-1__item-1">
+                    <div class="footer-container__card-1__item-1__lst">
+                        <ul>
+                            <div class="footer-container__card-1__lst__arrow">
+                                <p>About Tripadvisor</p>
+                                <i class="fa-solid fa-angle-down"></i>
+                            </div>
+                            <li>About Us</li>
+                            <li>Press</li>
+                            <li>Resources and Policies</li>
+                            <li>Careers</li>
+                            <li>Trust & Safety</li>
+                            <li>Contact us</li>
+                            <li>Tripadvisor Technology</li>
+                            <li>Blog</li>
+                        </ul>
+                    </div>
+                    <div class="footer-container__card-1__item-1__lst">
+                        <ul>
+                            <div class="footer-container__card-1__lst__arrow">
+                                <p>Explore</p>
+                                <i class="fa-solid fa-angle-down"></i>
+                            </div>
+                            <li>Write a review</li>
+                            <li>Add a Place</li>
+                            <li>Join </li>
+                            <li>Travellers' Choice</li>
+                            <li>Help Centre</li>
+                            <li>Travel Stories</li>
+                        </ul>
+                    </div>
+                    <div class="footer-container__card-1__item-1__lst">
+                        <div>
+                            <ul>
+                                <div class="footer-container__card-1__lst__arrow">
+                                    <p>Do Business With Us</p>
+                                    <i class="fa-solid fa-angle-down"></i>
+                                </div>
+                                <li>Owners & DMO/CVB</li>
+                                <li>Business Advantage</li>
+                                <li>Sponsored Placements</li>
+                                <li>Advertise with Us</li>
+                                <li>Access our Content API</li>
+                            </ul>
+                            <ul>
+                                <div class="footer-container__card-1__lst__arrow">
+                                    <p class="space">Get The App</p>
+                                    <i class="fa-solid fa-angle-down"></i>
+                                </div>
+                                <li>iPhone App</li>
+                                <li>Android App</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-container__card-1__item-2">
+                    <div class="footer-container__card-1__item-2__lst">
+                        <ul>
+                            <div class="footer-container__card-1__lst__arrow">
+                                <p>Tripadvisor Sites</p>
+                                <i class="fa-solid fa-angle-down"></i>
+                            </div>
+                            <li>Book tours and attraction tickets on Viator</li>
+                        </ul>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <div class="footer-container__card-2">
+
+                <div class="footer-container__card-2__footer-2">
+                    <div class="footer-container__card-2__category">
+                        <div class="footer-container__card-2__category__rate">
+                            <p>₹ INR</p>
+                            <i class="fa-solid fa-angle-down"></i>
+                        </div>
+                        <div class="footer-container__card-2__category__country">
+                            <p>India</p>
+                            <i class="fa-solid fa-angle-down"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="footer-container__card-2__social-media">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-x-twitter"></i>
+                        <i class="fa-brands fa-pinterest"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                        <i class="fa-brands fa-tiktok"></i>
+                    </div>
+                </div>
+
+                <!--section 1-->
+                <div class="footer-container__card-2__item">
+                    <div class="footer-container__card-2__item__header">
+                        <img src="images/tripadvisor.png" alt="">
+                        <p> ©2025 Tripadvisor LLC All rights reserved.</p>
+
+                    </div>
+
+                    <ul>
+                        <li>Terms of Use</li>
+                        <li>Privacy and Cookies Statement</li>
+                        <li>Cookie consent</li>
+                        <li>Site Map</li>
+                        <li>How the site works</li>
+                        <li>Contact us</li>
+                        <li>Accessibility Statement</li>
+                    </ul>
+
+                    <p class="footer-container__card-2__p">This is the version of our website addressed to speakers of
+                        English in India. If you are a resident of another country or region, please select the
+                        appropriate
+                        version of Tripadvisor for your country or region in the drop-down menu...</p>
+                    <div class="footer-container__card-2__item__footer">
+                        <p>Read more</p>
+                        <i class="fa-solid fa-angle-down"></i>
+                    </div>
+                </div>
+
+                <!--section 2-->
+                <div class="footer-container__card-2__footer">
+                    <div class="footer-container__card-2__category">
+                        <div class="footer-container__card-2__category__rate">
+                            <p>₹ INR</p>
+                            <i class="fa-solid fa-angle-down"></i>
+                        </div>
+                        <div class="footer-container__card-2__category__country">
+                            <p>India</p>
+                            <i class="fa-solid fa-angle-down"></i>
+                        </div>
+
+                    </div>
+
+                    <div class="footer-container__card-2__social-media">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-x-twitter"></i>
+                        <i class="fa-brands fa-pinterest"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                        <i class="fa-brands fa-tiktok"></i>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
